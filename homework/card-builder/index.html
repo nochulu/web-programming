@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <title>Конструктор визиток</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+    <div class="main-container">
+        <form name="myForm">
+            <h2>Конструктор визиток</h2>
+
+            <div class="form-point">
+                <label class="input-name" for="org">Наименование организации</label>
+                <input type="text" id="org" class="main-info" value="ООО «Ориентир»" />
+            </div>
+
+            <div class="form-point">
+                <label class="input-name" for="name">Фамилия, имя, отчество</label>
+                <div class="flex-container">
+                    <input type="text" id="name" class="main-info" value="Фёдоров Иван Семенович" />
+
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="name-align" value="0" class="radio-button" />
+                            <img class="radio-image" src="alignleft.svg" alt="По левому краю" />
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="name-align" value="1" class="radio-button" checked />
+                            <img class="radio-image" src="aligncenter.svg" alt="По центру" />
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="name-align" value="2" class="radio-button" />
+                            <img class="radio-image" src="alignright.svg" alt="По правому краю" />
+                        </label>
+                    </div>
+
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="name-size" value="0" class="radio-button" />
+                            <span class="text-size">24px</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="name-size" value="1" class="radio-button" checked />
+                            <span class="text-size">26px</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="name-size" value="2" class="radio-button" />
+                            <span class="text-size">28px</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-point">
+                <label class="input-name" for="post">Должность</label>
+                <div class="flex-container">
+                    <input type="text" id="post" class="main-info" value="Менеджер по развитию" />
+
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="post-align" value="0" class="radio-button" />
+                            <img class="radio-image" src="alignleft.svg" alt="По левому краю" />
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="post-align" value="1" class="radio-button" checked />
+                            <img class="radio-image" src="aligncenter.svg" alt="По центру" />
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="post-align" value="2" class="radio-button" />
+                            <img class="radio-image" src="alignright.svg" alt="По правому краю" />
+                        </label>
+                    </div>
+
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="post-size" value="0" class="radio-button" />
+                            <span class="text-size">14px</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="post-size" value="1" class="radio-button" checked />
+                            <span class="text-size">16px</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="post-size" value="2" class="radio-button" />
+                            <span class="text-size">18px</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-point">
+                <label class="input-name" for="phone1">Телефон</label>
+                <input type="tel" id="phone1" class="main-info" value="8 (999) 123-45-67" />
+
+                <div class="div-add-num" id="add-block">
+                    <button type="button" class="icon-button" onclick="addNumber()">
+                        <img src="add.svg" alt="Добавить" />
+                    </button>
+                    <span class="small-text">Добавить еще один телефон</span>
+                </div>
+
+                <div class="div-new-num" id="new-block">
+                    <input type="tel" id="phone2" class="main-info" />
+                    <button type="button" class="icon-button" onclick="removeNumber()">
+                        <img src="remove.svg" alt="Удалить" />
+                    </button>
+                </div>
+            </div>
+
+            <div class="form-point">
+                <label class="input-name" for="email">E-mail</label>
+                <div class="flex-container">
+                    <input type="text" id="email" class="main-info" value="fedorov.is@orientir.org" />
+                    <input type="checkbox" id="see-email" class="checkbox" checked />
+                    <label for="see-email" class="small-text">Отображать</label>
+                </div>
+            </div>
+
+            <div class="form-point">
+                <label class="input-name" for="address">Адрес</label>
+                <div class="flex-container">
+                    <input type="text" id="address" class="main-info" value="Иркутск, Байкальская, 421, оф. 12" />
+                    <input type="checkbox" id="see-address" class="checkbox" />
+                    <label for="see-address" class="small-text">Отображать</label>
+                </div>
+            </div>
+
+            <button type="button" id="use" onclick="createCard()">Применить</button>
+        </form>
+
+        <div class="business-card" id="card">
+            <div class="org" id="card-org"></div>
+            <div class="name" id="card-name"></div>
+            <div class="post" id="card-post"></div>
+            <div class="info">
+                <div id="card-phone1"></div>
+                <div id="card-phone2"></div>
+                <div id="card-email"></div>
+                <div id="card-address"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

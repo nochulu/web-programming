@@ -1,0 +1,159 @@
+body {
+    margin: 0;
+    background-color: #ececec;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 12px;
+    color: #707070;
+}
+
+.main-container {
+    display: flex;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+/*форма*/
+form {
+    width: 570px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: 20px 15px;
+    background-color: white;
+}
+h2 {
+    margin: 0 0 18px 0;
+    font-size: 18px;
+    color: #222;
+}
+.form-point {
+    margin-bottom: 14px;
+}
+.input-name {
+    display: block;
+    margin-bottom: 3px;
+}
+.main-info {
+    width: 254px;
+    height: 26px;
+    box-sizing: border-box;
+    padding: 0 6px;
+    border: 1px solid #c9c9c9;
+    border-radius: 2px;
+    font-family: inherit;
+    font-size: 12px;
+}
+.flex-container {
+    display: flex;
+    align-items: center;
+}
+.small-text {
+    font-size: 10px;
+}
+
+/* переключатели выравнивания и размера*/
+.radio-group {
+    display: flex;
+    margin-left: 20px;
+}
+.radio-label {
+    display: flex;
+    align-items: center;
+}
+.radio-button {
+    display: none;
+}
+.radio-image {
+    width: 18px;
+    height: 14px;
+    padding: 5px 4px;
+    cursor: pointer;
+}
+.text-size {
+    padding: 3px 5px;
+    font-size: 10px;
+    cursor: pointer;
+}
+.radio-button:checked ~ .radio-image,
+.radio-button:checked ~ .text-size {
+    background-color: #d9d9d9;
+}
+
+/*телефоны*/
+.div-add-num {
+    display: flex;
+    align-items: center;
+    margin-top: 6px;
+}
+.div-new-num {
+    display: none;
+    align-items: center;
+    margin-top: 6px;
+}
+.icon-button {
+    padding: 0;
+    margin-right: 8px;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    display: flex;
+}
+.div-new-num .icon-button {
+    margin: 0 0 0 8px;
+}
+
+/*чекбоксы */
+.checkbox {
+    width: 13px;
+    height: 13px;
+    margin: 0 5px 0 16px;
+    accent-color: #707070;
+}
+
+/*кнопка*/
+#use {
+    height: 32px;
+    padding: 0 28px;
+    border: 0;
+    border-radius: 16px;
+    background-color: #3b86e8;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/*визитка*/
+.business-card {
+    display: none;           
+    flex-direction: column;
+    width: 450px;
+    min-height: 270px;
+    box-sizing: border-box;
+    margin: 80px 0 0 65px;
+    padding: 20px 18px;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+    color: #222;
+}
+.org {
+    font-size: 10px;
+    text-align: center;
+}
+.name {
+    margin-top: 20px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+.post {
+    margin-top: 4px;
+    color: #555;
+    overflow-wrap: anywhere;
+}
+.info {
+    width: 50%;
+    margin: 16px 0 0 50%;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #555;
+    overflow-wrap: anywhere;
+}
