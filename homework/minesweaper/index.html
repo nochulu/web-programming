@@ -1,22 +1,23 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Сапёр</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сапёр</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Сапёр</h1>
-<div class="bar">
-  <span>Мин: <b id="mines"></b></span>
-  <span>Флажков: <b id="flags">0</b></span>
-  <span class="msg" id="msg" role="status"></span>
-  <button class="new" id="new" type="button">Новая игра</button>
-</div>
-<div class="board" id="board" tabindex="0" role="grid" aria-label="Игровое поле 12 на 12"></div>
-<p class="help">Левая кнопка мыши — открыть, правая — флажок. С клавиатуры: стрелки — курсор, Пробел или Enter — открыть, Ctrl+Пробел или Ctrl+Enter — флажок.</p>
+  <div id="info">
+    <span>Мин осталось: <b id="minesLeft"></b></span>
+    <button id="restart">Новая игра</button>
+  </div>
+  <div id="board" role="grid" aria-label="Игровое поле"></div>
+  <div id="msg" aria-live="polite"></div>
+  <div id="hint">
+    Мышь: ЛКМ — открыть, ПКМ — флажок. Клавиатура: стрелки — курсор,
+    Пробел/Enter — открыть, Ctrl+Пробел / Ctrl+Enter — флажок.
+  </div>
 
-<script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
